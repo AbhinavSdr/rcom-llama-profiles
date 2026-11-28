@@ -77,6 +77,7 @@ $serverArgs = @(
     "--jinja",
     "--chat-template-file", $TEMPLATE_DIR,
     "--reasoning-format", "deepseek",
+    "--no-reasoning-preserve",
 
     # Qwen 3.8 Coding Sampling Profile
     "--temp", "0.6",
